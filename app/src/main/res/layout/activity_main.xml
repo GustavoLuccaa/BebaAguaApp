@@ -1,0 +1,488 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- activity_bebida.xml -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:background="#FFFFFF">
+
+    <!-- Linha superior: Peso + Botão Calcular (opcional) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginTop="10dp">
+
+        <TextView
+            android:id="@+id/tv_label_peso"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Peso"
+            android:textSize="16sp"
+            android:paddingEnd="8dp" />
+
+        <EditText
+            android:id="@+id/edt_peso"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="70"
+            android:inputType="numberDecimal"
+            android:padding="8dp" />
+
+        <Button
+            android:id="@+id/btn_calcular"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Calcular"
+            android:layout_marginStart="8dp" />
+    </LinearLayout>
+
+    <!-- Espaço -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="8dp" />
+
+    <!-- Grid de 4x4 dentro de ScrollView (para telas pequenas) -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <GridLayout
+            android:id="@+id/grid_copos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="4"
+            android:rowCount="4"
+            android:useDefaultMargins="true"
+            android:alignmentMode="alignMargins">
+
+            <!-- Cada célula: ImageButton (copo) + label ml -->
+            <!-- Repetir 16 vezes com ids img_copo_1 ... img_copo_16 -->
+
+            <!-- Linha 1 -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:gravity="center_horizontal">
+
+                <ImageButton
+                    android:id="@+id/img_copo_1"
+                    android:layout_width="72dp"
+                    android:layout_height="72dp"
+                    android:padding="6dp"
+                    android:background="@null"
+                    android:adjustViewBounds="true"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/copo"
+                    android:contentDescription="Copo 150 ml"
+                    android:clickable="true" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="150 ml"
+                    android:textSize="12sp"
+                    android:paddingTop="4dp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:gravity="center_horizontal">
+                <ImageButton
+                    android:id="@+id/img_copo_2"
+                    android:layout_width="72dp"
+                    android:layout_height="72dp"
+                    android:padding="6dp"
+                    android:background="@null"
+                    android:adjustViewBounds="true"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/copo"
+                    android:contentDescription="Copo 150 ml"
+                    android:clickable="true" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="150 ml" android:textSize="12sp" android:paddingTop="4dp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:gravity="center_horizontal">
+                <ImageButton
+                    android:id="@+id/img_copo_3"
+                    android:layout_width="72dp"
+                    android:layout_height="72dp"
+                    android:padding="6dp"
+                    android:background="@null"
+                    android:adjustViewBounds="true"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/copo"
+                    android:contentDescription="Copo 150 ml"
+                    android:clickable="true" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="150 ml" android:textSize="12sp" android:paddingTop="4dp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:gravity="center_horizontal">
+                <ImageButton
+                    android:id="@+id/img_copo_4"
+                    android:layout_width="72dp"
+                    android:layout_height="72dp"
+                    android:padding="6dp"
+                    android:background="@null"
+                    android:adjustViewBounds="true"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/copo"
+                    android:contentDescription="Copo 150 ml"
+                    android:clickable="true" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="150 ml" android:textSize="12sp" android:paddingTop="4dp" />
+            </LinearLayout>
+
+            <!-- Linha 2 -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:gravity="center_horizontal">
+                <ImageButton
+                    android:id="@+id/img_copo_5"
+                    android:layout_width="72dp"
+                    android:layout_height="72dp"
+                    android:padding="6dp"
+                    android:background="@null"
+                    android:adjustViewBounds="true"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/copo"
+                    android:contentDescription="Copo 150 ml"
+                    android:clickable="true" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="150 ml" android:textSize="12sp" android:paddingTop="4dp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:gravity="center_horizontal">
+                <ImageButton
+                    android:id="@+id/img_copo_6"
+                    android:layout_width="72dp"
+                    android:layout_height="72dp"
+                    android:padding="6dp"
+                    android:background="@null"
+                    android:adjustViewBounds="true"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/copo"
+                    android:contentDescription="Copo 150 ml"
+                    android:clickable="true" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="150 ml" android:textSize="12sp" android:paddingTop="4dp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:gravity="center_horizontal">
+                <ImageButton
+                    android:id="@+id/img_copo_7"
+                    android:layout_width="72dp"
+                    android:layout_height="72dp"
+                    android:padding="6dp"
+                    android:background="@null"
+                    android:adjustViewBounds="true"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/copo"
+                    android:contentDescription="Copo 150 ml"
+                    android:clickable="true" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="150 ml" android:textSize="12sp" android:paddingTop="4dp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:gravity="center_horizontal">
+                <ImageButton
+                    android:id="@+id/img_copo_8"
+                    android:layout_width="72dp"
+                    android:layout_height="72dp"
+                    android:padding="6dp"
+                    android:background="@null"
+                    android:adjustViewBounds="true"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/copo"
+                    android:contentDescription="Copo 150 ml"
+                    android:clickable="true" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="150 ml" android:textSize="12sp" android:paddingTop="4dp" />
+            </LinearLayout>
+
+            <!-- Linha 3 -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:gravity="center_horizontal">
+                <ImageButton
+                    android:id="@+id/img_copo_9"
+                    android:layout_width="72dp"
+                    android:layout_height="72dp"
+                    android:padding="6dp"
+                    android:background="@null"
+                    android:adjustViewBounds="true"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/copo"
+                    android:contentDescription="Copo 150 ml"
+                    android:clickable="true" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="150 ml" android:textSize="12sp" android:paddingTop="4dp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:gravity="center_horizontal">
+                <ImageButton
+                    android:id="@+id/img_copo_10"
+                    android:layout_width="72dp"
+                    android:layout_height="72dp"
+                    android:padding="6dp"
+                    android:background="@null"
+                    android:adjustViewBounds="true"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/copo"
+                    android:contentDescription="Copo 150 ml"
+                    android:clickable="true" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="150 ml" android:textSize="12sp" android:paddingTop="4dp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:gravity="center_horizontal">
+                <ImageButton
+                    android:id="@+id/img_copo_11"
+                    android:layout_width="72dp"
+                    android:layout_height="72dp"
+                    android:padding="6dp"
+                    android:background="@null"
+                    android:adjustViewBounds="true"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/copo"
+                    android:contentDescription="Copo 150 ml"
+                    android:clickable="true" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="150 ml" android:textSize="12sp" android:paddingTop="4dp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:gravity="center_horizontal">
+                <ImageButton
+                    android:id="@+id/img_copo_12"
+                    android:layout_width="72dp"
+                    android:layout_height="72dp"
+                    android:padding="6dp"
+                    android:background="@null"
+                    android:adjustViewBounds="true"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/copo"
+                    android:contentDescription="Copo 150 ml"
+                    android:clickable="true" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="150 ml" android:textSize="12sp" android:paddingTop="4dp" />
+            </LinearLayout>
+
+            <!-- Linha 4 -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:gravity="center_horizontal">
+                <ImageButton
+                    android:id="@+id/img_copo_13"
+                    android:layout_width="72dp"
+                    android:layout_height="72dp"
+                    android:padding="6dp"
+                    android:background="@null"
+                    android:adjustViewBounds="true"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/copo"
+                    android:contentDescription="Copo 150 ml"
+                    android:clickable="true" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="150 ml" android:textSize="12sp" android:paddingTop="4dp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:gravity="center_horizontal">
+                <ImageButton
+                    android:id="@+id/img_copo_14"
+                    android:layout_width="72dp"
+                    android:layout_height="72dp"
+                    android:padding="6dp"
+                    android:background="@null"
+                    android:adjustViewBounds="true"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/copo"
+                    android:contentDescription="Copo 150 ml"
+                    android:clickable="true" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="150 ml" android:textSize="12sp" android:paddingTop="4dp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:gravity="center_horizontal">
+                <ImageButton
+                    android:id="@+id/img_copo_15"
+                    android:layout_width="72dp"
+                    android:layout_height="72dp"
+                    android:padding="6dp"
+                    android:background="@null"
+                    android:adjustViewBounds="true"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/copo"
+                    android:contentDescription="Copo 150 ml"
+                    android:clickable="true" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="150 ml" android:textSize="12sp" android:paddingTop="4dp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:gravity="center_horizontal">
+                <ImageButton
+                    android:id="@+id/img_copo_16"
+                    android:layout_width="72dp"
+                    android:layout_height="72dp"
+                    android:padding="6dp"
+                    android:background="@null"
+                    android:adjustViewBounds="true"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/copo"
+                    android:contentDescription="Copo 150 ml"
+                    android:clickable="true" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="150 ml" android:textSize="12sp" android:paddingTop="4dp" />
+            </LinearLayout>
+
+        </GridLayout>
+    </ScrollView>
+
+    <!-- Área inferior: mostra quantos copos foram tomados e quantos faltam -->
+    <LinearLayout
+        android:id="@+id/area_inferior"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="#FFF9C4"
+        android:padding="12dp"
+        android:gravity="center_vertical">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tv_label_tomados"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Copos tomados"
+                android:textSize="14sp"/>
+
+            <TextView
+                android:id="@+id/tv_copos_tomados"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0"
+                android:textStyle="bold"
+                android:textSize="20sp"
+                android:paddingTop="4dp"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <TextView
+                android:id="@+id/tv_label_faltando"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Faltam"
+                android:textSize="14sp"/>
+
+            <TextView
+                android:id="@+id/tv_copos_faltando"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="16"
+                android:textStyle="bold"
+                android:textSize="20sp"
+                android:paddingTop="4dp"/>
+
+        </LinearLayout>
+
+        <!-- Botão limpar -->
+        <ImageButton
+            android:id="@+id/btn_limpar"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:adjustViewBounds="true"
+            android:scaleType="fitCenter"
+            android:layout_marginStart="12dp"
+            android:padding="6dp"
+            android:background="@null"
+            android:src="@drawable/apagador"
+            android:contentDescription="Limpar registros" />
+
+    </LinearLayout>
+
+</LinearLayout>
